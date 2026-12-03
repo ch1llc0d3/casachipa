@@ -1,7 +1,7 @@
 /* Casa Chipa: warm paper, toasted crust and Paraguayan roots. */
 :root {
-  --bg:#faf7f0; --bg-2:#efe9dc; --surface:#fffdf8; --ink:#382d23; --ink-soft:#746757;
-  --accent:#954627; --accent-ink:#fffaf1; --olive:#555d3d; --line:#dcd4c5;
+  --bg:#F8F2EF; --bg-2:#E5D6CE; --surface:#E7EBEE; --ink:#382d23; --ink-soft:#746757;
+  --accent:#DEC3B3; --accent-ink:#382d23; --olive:#D2DCE4; --line:#dcd4c5;
   --serif:"Cormorant Garamond",Georgia,serif; --sans:"Jost","Helvetica Neue",Arial,sans-serif;
   --gutter:clamp(1.25rem,5vw,5rem); --section:clamp(4rem,8vw,7rem); color-scheme:light;
 }
